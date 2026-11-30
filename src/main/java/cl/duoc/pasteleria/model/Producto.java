@@ -1,4 +1,4 @@
-package cl.duoc.pateleria.model;
+package cl.duoc.pasteleria.model;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

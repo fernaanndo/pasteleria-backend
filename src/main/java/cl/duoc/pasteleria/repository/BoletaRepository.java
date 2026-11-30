@@ -1,6 +1,6 @@
-package cl.duoc.pateleria.repository;
+package cl.duoc.pasteleria.repository;
 
-import cl.duoc.pateleria.model.Boleta;
+import cl.duoc.pasteleria.model.Boleta;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.List;

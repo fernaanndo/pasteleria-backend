@@ -1,6 +1,6 @@
-package cl.duoc.pateleria.exception;
+package cl.duoc.pasteleria.exception;
 
-import cl.duoc.pateleria.dto.ErrorResponse;
+import cl.duoc.pasteleria.dto.ErrorResponse;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.converter.HttpMessageNotReadableException;

@@ -1,6 +1,6 @@
-package cl.duoc.pateleria.repository;
+package cl.duoc.pasteleria.repository;
 
-import cl.duoc.pateleria.model.Usuario;
+import cl.duoc.pasteleria.model.Usuario;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.Optional;

@@ -1,13 +1,13 @@
-package cl.duoc.pateleria;
+package cl.duoc.pasteleria;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class PateleriaBackendApplication {
+public class PasteleriaBackendApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(PateleriaBackendApplication.class, args);
+		SpringApplication.run(PasteleriaBackendApplication.class, args);
 	}
 
 }
