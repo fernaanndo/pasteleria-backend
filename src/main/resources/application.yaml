@@ -1,3 +1,23 @@
 spring:
   application:
     name: pateleria-backend
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/pasteleria?createDatabaseIfNotExist=true&serverTimezone=America/Santiago}
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD:p4ssw0rd!}
+  jpa:
+    hibernate:
+      ddl-auto: update      # crea y actualiza las tablas a partir de las entidades
+    open-in-view: false
+
+app:
+  jwt:
+    # En producción se define la variable de entorno JWT_SECRET (mínimo 32 caracteres).
+    secret: ${JWT_SECRET:clave-solo-para-desarrollo-local-cambiar-en-produccion}
+    expiracion-minutos: 60
+  cors:
+    origenes: ${CORS_ORIGENES:http://localhost:5173}
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
