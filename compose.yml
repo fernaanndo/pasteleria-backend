@@ -1,0 +1,13 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: pasteleria-mysql
+    ports:
+      - "3306:3306"
+    environment:
+      - MYSQL_ROOT_PASSWORD=p4ssw0rd!
+      - MYSQL_DATABASE=pasteleria
+    volumes:
+      - mysql_data:/var/lib/mysql   # aquí quedan los datos aunque se apague el contenedor
+volumes:
+  mysql_data:
